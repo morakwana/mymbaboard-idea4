@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start My Startup | Full Back Office for R1,888/month</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html" class="logo">MyMBA<span>Board</span></a>
+        <button class="mobile-menu-btn">☰</button>
+        <ul class="nav-links">
+            <li><a href="start-my-startup.html">Start My Startup</a></li>
+            <li><a href="fund-a-business.html">Fund a Business</a></li>
+            <li><a href="apply-for-funding.html">Apply for Funding</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section style="padding: 2rem 5%; text-align: center;">
+        <h1>START MY STARTUP</h1>
+        <p style="font-size: 1.5rem; color: var(--accent-red); font-weight: bold;">Full back office · R1,888/month</p>
+    </section>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; padding: 2rem 5%; max-width: 1200px; margin: 0 auto;">
+        
+        <div class="service-card">
+            <div class="icon">💰</div>
+            <h3>FINANCE</h3>
+            <ul style="text-align: left; list-style: none;">
+                <li>✓ Invoicing automation</li>
+                <li>✓ Expense tracking</li>
+                <li>✓ SARS compliance</li>
+                <li>✓ Monthly reporting</li>
+            </ul>
+        </div>
+        
+        <div class="service-card">
+            <div class="icon">👥</div>
+            <h3>HR & COMPLIANCE</h3>
+            <ul style="text-align: left; list-style: none;">
+                <li>✓ Employee contracts</li>
+                <li>✓ Leave management</li>
+                <li>✓ CCMA/legal support</li>
+                <li>✓ Policy documents</li>
+            </ul>
+        </div>
+        
+        <div class="service-card">
+            <div class="icon">📢</div>
+            <h3>MARKETING</h3>
+            <ul style="text-align: left; list-style: none;">
+                <li>✓ 1-page website in 4hrs</li>
+                <li>✓ Social media templates</li>
+                <li>✓ Email newsletter</li>
+                <li>✓ SEO basics</li>
+            </ul>
+        </div>
+        
+        <div class="service-card">
+            <div class="icon">⚙️</div>
+            <h3>ADMIN & TECH</h3>
+            <ul style="text-align: left; list-style: none;">
+                <li>✓ Database cleanup</li>
+                <li>✓ Automation setup</li>
+                <li>✓ Workflow documentation</li>
+                <li>✓ Tool integration</li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="text-align: center; padding: 2rem;">
+        <button class="btn-primary" id="openSignupModal" style="font-size: 1.2rem; padding: 1rem 2rem;">👉 START MY BUSINESS 👈</button>
+        <p class="mt-2">No setup fee · Cancel anytime · 24hr support</p>
+    </div>
+</main>
+
+<!-- Sign-up Modal (same as index.html) -->
+<div id="signupModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Start Your Business</h2>
+        <p>R1,888/month · No contract</p>
+        <div id="signupAlert"></div>
+        <form id="signupForm">
+            <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" id="full_name" required>
+            </div>
+            <div class="form-group">
+                <label>Email *</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label>WhatsApp *</label>
+                <input type="tel" id="whatsapp" placeholder="+27 XX XXX XXXX" required>
+            </div>
+            <div class="form-group">
+                <label>Business Name *</label>
+                <input type="text" id="business_name" required>
+            </div>
+            <div class="form-group">
+                <label>Monthly Turnover (ZAR) *</label>
+                <input type="number" id="monthly_turnover" required>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%">Continue to Payment</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 MyMBA Board. All rights reserved.</p>
+    <p>📞 WhatsApp: 076 123 4567 | 📧 hello@mymbaboard.com</p>
+</footer>
+
+<a href="https://wa.me/27761234567" class="whatsapp-float" target="_blank">💬</a>
+
+<script src="main.js"></script>
+</body>
+</html>
